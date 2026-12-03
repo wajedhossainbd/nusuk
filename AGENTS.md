@@ -24,7 +24,7 @@ Run the test, lint and type-check commands that exist before every push.
 - Staging: none
 - Pull requests go to: `main`
 - Agent branches: `claude/<type>/<task>`, `agy/<type>/<task>`, `oc/<type>/<task>`; owner: `wajed/<type>/<task>`
-- Never push to the production branch; open a pull request. **The owner merges.**
+- Never push to the production branch; open a pull request. **The owner merges**, except Claude Code may merge its own pull requests under the shared standard's rule (`~/.claude-master/Standards/agents.md`).
 
 ## Environment
 No environment files. Never commit `.env*` files, keys or tokens (they are gitignored).
